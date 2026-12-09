@@ -109,6 +109,11 @@ before shipping it as `qlcat`:
 python3 -c 'from pathlib import Path; from struct import pack; Path("qlcat").write_bytes(b"]!QDOS File Header" + pack(">HBBII", 15, 0, 1, 1024, 0) + Path("qlcat_bin").read_bytes())'
 ```
 
-## License
+## Related Projects
 
-BSD 2-Clause License. See `LICENSE` for details.
+Interested in more software for the Sinclair QL? Visit my [GitHub profile](https://github.com/steve-at-oblique) for a collection of my other QL projects.
+
+## Copyright
+
+Copyright 2026 Steve Jennen. See [LICENSE](LICENSE) for the BSD 2-Clause
+license and third-party notices.
